@@ -5,6 +5,8 @@ let passwordLength = 15
 let autoPasswordOne = document.getElementById("random-password-one")
 let autoPasswordTwo = document.getElementById("random-password-two")
 
+console.log(typeof autoPasswordOne)
+
 function randomPasswordCharacter(){
    let randomNumber = Math.floor(Math.random() * characters.length)
    return characters[randomNumber]
@@ -27,8 +29,6 @@ function generateRandomPassword(){
     autoPasswordTwo.textContent = createPassword()
 }
 
-const randomPassword1 = generateRandomPassword()
-const randomPassword2 = generateRandomPassword()
  
 console.log(randomPassword1)
 console.log(randomPassword2)
