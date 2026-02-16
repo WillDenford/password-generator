@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    background-color: #1F2937;
+}
+
+#password-form{
+    width: 320px;
+    height: 320px;
+    margin: 48px auto;
+    border: 1px solid rgb(179, 177, 177);
+    border-radius: 16px;
+    padding: 12px;
+}
+
+h1{
+    color: white;
+}
+
+p{
+    color: rgb(210, 207, 207);
+    margin-top: 2px;
+    margin-bottom: 48px;
+}
+
+button {
+    background-color: #10B981;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+hr #line-break { 
+    border: none; 
+    margin: 30px;
+    height: 1px;
+}
+
+.password-boxes{
+    display: flex;
+    justify-content: space-around;
+}
+.password-box{
+    margin-top: 16px;
+    padding: 4px;
+    background-color: #3d4f6a;
+    width: fit-content;
+    color: #55f991;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: smaller;
+}
